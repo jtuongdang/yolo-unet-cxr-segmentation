@@ -6,7 +6,7 @@ English | [Tiếng Việt](README.vi.md)
 
 > **Find the abnormal regions, then outline the collapsed lung.** YOLO11 locates four groups of findings, and U-Net++ segments pneumothorax pixel by pixel.
 
-[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20NC%201.0.0-yellow.svg)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 ![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?logo=pytorch&logoColor=white)
 ![YOLO11](https://img.shields.io/badge/Detection-YOLO11-00b8d9)
 ![U-Net++](https://img.shields.io/badge/Segmentation-U--Net%2B%2B-blue)
@@ -144,6 +144,8 @@ yolo-unet-cxr-segmentation/
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 J Tuong. Third-party components keep their own licenses, listed in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+Copyright © 2026 J Tuong. Licensed under the [GNU Affero General Public License v3.0](LICENSE). Third-party components keep their own licenses, listed in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
-> **Note:** this project uses Ultralytics YOLO, which is licensed under AGPL-3.0. Read the notices before you redistribute it or offer it as a service.
+If you share a modified version, or let others use one over a network, you must offer them its source code under the same license.
+
+X-ray images in this repository come from the datasets above and are not covered by the AGPL; their owners' terms apply.

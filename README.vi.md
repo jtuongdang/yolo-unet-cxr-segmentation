@@ -6,7 +6,7 @@
 
 > **Tìm vùng bất thường, rồi khoanh đúng phần tràn khí.** YOLO11 định vị bốn nhóm tổn thương, U-Net++ phân đoạn tràn khí màng phổi theo từng điểm ảnh.
 
-[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20NC%201.0.0-yellow.svg)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 ![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?logo=pytorch&logoColor=white)
 ![YOLO11](https://img.shields.io/badge/Detection-YOLO11-00b8d9)
 ![U-Net++](https://img.shields.io/badge/Segmentation-U--Net%2B%2B-blue)
@@ -144,6 +144,8 @@ yolo-unet-cxr-segmentation/
 
 ## Giấy phép
 
-[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 J Tuong. Thành phần bên thứ ba giữ giấy phép riêng, liệt kê trong [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+Bản quyền © 2026 J Tuong. Phát hành theo [GNU Affero General Public License v3.0](LICENSE). Thành phần bên thứ ba giữ giấy phép riêng, liệt kê trong [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
-> **Lưu ý:** dự án này dùng Ultralytics YOLO theo giấy phép AGPL-3.0. Hãy đọc thông báo bản quyền trước khi phân phối lại hoặc cung cấp thành dịch vụ.
+Nếu bạn chia sẻ bản đã sửa, hoặc cho người khác dùng qua mạng, bạn phải cung cấp mã nguồn của bản đó theo cùng giấy phép.
+
+Ảnh X-quang trong repo lấy từ các bộ dữ liệu nêu trên và không thuộc phạm vi AGPL; điều khoản của chủ sở hữu dữ liệu được áp dụng.

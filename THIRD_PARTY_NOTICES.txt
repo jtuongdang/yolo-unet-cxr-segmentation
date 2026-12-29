@@ -15,18 +15,19 @@ installation.
 PLEASE READ FIRST
 ==============================================================================
 
-Ultralytics YOLO is licensed under AGPL-3.0, or under a separate commercial
-license from Ultralytics. AGPL-3.0 has conditions that can extend to software
-combined with it, including software offered over a network. The LICENSE file of
-this repository does not replace or reduce those conditions. Before you
-redistribute this project or offer it as a service, read the terms:
+Copyright (C) 2026 J Tuong. This project is licensed under the GNU Affero
+General Public License, version 3 (see LICENSE). It uses Ultralytics YOLO, which
+is licensed under AGPL-3.0, or under a separate commercial license from
+Ultralytics:
 
     https://github.com/ultralytics/ultralytics/blob/main/LICENSE
     https://www.ultralytics.com/license
 
 The model weights were trained on SIIM-ACR Pneumothorax Segmentation and
-VinDr-CXR data. The datasets are not included here. Their owners' terms of use
-apply to the data and may limit how trained models can be used.
+VinDr-CXR data. The full datasets are not included here. Sample
+X-rays and figures that show them come from these datasets. They are not
+covered by the AGPL. The dataset owners' terms of use apply to them and may
+limit how trained models can be used.
 
     https://www.kaggle.com/c/siim-acr-pneumothorax-segmentation
     https://www.kaggle.com/c/vinbigdata-chest-xray-abnormalities-detection
