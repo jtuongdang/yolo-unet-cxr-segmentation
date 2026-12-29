@@ -144,4 +144,6 @@ yolo-unet-cxr-segmentation/
 
 ## Giấy phép
 
-[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 J Tuong. Dữ liệu và mô hình bên thứ ba giữ điều khoản riêng.
+[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 J Tuong. Thành phần bên thứ ba giữ giấy phép riêng, liệt kê trong [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+
+> **Lưu ý:** dự án này dùng Ultralytics YOLO theo giấy phép AGPL-3.0. Hãy đọc thông báo bản quyền trước khi phân phối lại hoặc cung cấp thành dịch vụ.

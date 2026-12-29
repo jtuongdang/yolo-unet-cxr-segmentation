@@ -144,4 +144,6 @@ yolo-unet-cxr-segmentation/
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 J Tuong. The datasets and third-party models keep their own terms.
+[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 J Tuong. Third-party components keep their own licenses, listed in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+
+> **Note:** this project uses Ultralytics YOLO, which is licensed under AGPL-3.0. Read the notices before you redistribute it or offer it as a service.
